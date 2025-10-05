@@ -1,0 +1,7 @@
+## Installation
+1. Clone the repository:
+   git clone https://github.com/JHXStudioriginal/CVX.git
+2. Navigate to the project directory:
+   cd CVX
+3.Build:
+   make
