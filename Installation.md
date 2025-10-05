@@ -4,4 +4,4 @@
 2. Navigate to the project directory:
    `cd CVX`
 3. Build:
-   `make`
+   `sudo make install`
