@@ -11,6 +11,7 @@
 ## Built-in Commands
    ### CVX Shell comes with a few essential built-in commands to help you navigate and get information about your session:
    #### `cd` Change the current working directory.
-   #### `pwd` Show the current working directory
-   #### `cvx --version` Display the installed CVX Shell version
-   #### `cvx -version` Alternative command to display the CVX Shell version
+   #### `pwd` Show the current working directory.
+   #### `cvx --version` Display the installed CVX Shell version.
+   #### `help` Show the built-in commands.
+   #### `cvx -version` Alternative command to display the CVX Shell version.
