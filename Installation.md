@@ -6,4 +6,4 @@
 3. Build:
    `sudo make install`
 
-### command `sudo make install` install CVX Shell to /usr/local/bin/ and creates a configuration file `/etc/cvx.conf` with basic settings.
+###### command `sudo make install` install CVX Shell to /usr/local/bin/ and creates a configuration file `/etc/cvx.conf` with basic settings.
