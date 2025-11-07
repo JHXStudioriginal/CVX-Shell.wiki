@@ -1,8 +1,8 @@
 ## Installation
 1. Clone the repository:
-   `git clone https://github.com/JHXStudioriginal/CVX.git`
+   `git clone https://github.com/JHXStudioriginal/CVX-Shell.git`
 2. Navigate to the project directory:
-   `cd CVX`
+   `cd CVX-Shell`
 3. Build:
    `sudo make install`
 
