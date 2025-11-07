@@ -1,18 +1,49 @@
 # CVX Shell
 
-   CVX is a simple, lightweight shell written in C, perfect for experimenting.
+CVX is a simple, lightweight shell written in C, perfect for tinkering, learning, or just messing around in your terminal.
+
+---
 
 ## Key Features
-- Lightweight and fast command execution
-- Supports standard operators like pipes (|), redirection (<, >, >>, <<), logical operators (&&), and history expansion (!!).
-- Modular architecture for easy extensions
-- Customizable aliases and scripting support
-- Cross-platform compatibility with Linux environments
+
+- Fast and lightweight command execution
+- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, and **history expansion (`!!`)**
+- Modular design makes it easy to extend
+- Supports **aliases** and simple **scripting**
+- Works smoothly on most Linux environments
+- Built-in safety: max 16 commands per pipeline
+
+---
 
 ## Built-in Commands
-   ### CVX Shell comes with a few essential built-in commands to help you navigate and get information about your session:
-   #### `cd` Change the current working directory.
-   #### `pwd` Show the current working directory.
-   #### `help` Show the built-in commands.
-   #### `cvx --version` Display the installed CVX Shell version.
-   #### `cvx -version` Alternative command to display the CVX Shell version.
+
+CVX comes with a handful of essential built-in commands:
+
+| Command | Description |
+|---------|-------------|
+| `cd` | Change the current working directory (`cd ~`, `cd /tmp`, etc.) |
+| `pwd` | Show the current working directory (`-L` logical, `-P` physical, `--help`) |
+| `help` | Show all available built-in commands |
+| `history` | Show the list of executed commands |
+| `!!` | Repeat the last command from history |
+| `echo [args]` | Print arguments, supports environment variables like `$HOME` |
+| `export VAR=value` | Set environment variables |
+| `ls` | Lists files, automatically adds `--color=auto` |
+| `cvx --version` | Display CVX Shell version |
+| `cvx -version` | Alternative version display |
+| `cvx -v` | Another alternative version display |
+
+---
+
+### Notes
+
+- Pipelines support up to 16 commands. Beyond that, CVX will refuse to run the pipeline.
+- `cvx -l` loads `/etc/profile` and `~/.profile`. Be careful not to overwrite important files.
+- Fast, tiny C implementation with [linenoise](https://github.com/antirez/linenoise) for line editing.
+
+---
+
+#### License
+
+###### CVX Shell is free software, released under GNU GPL v3.0.  
+###### Includes [linenoise](https://github.com/antirez/linenoise) by antirez (BSD 2-Clause License).
