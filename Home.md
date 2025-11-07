@@ -4,6 +4,7 @@
 
 ## Key Features
 - Lightweight and fast command execution
+- Supports standard operators like pipes (|), redirection (<, >, >>, <<), logical operators (&&), and history expansion (!!).
 - Modular architecture for easy extensions
 - Customizable aliases and scripting support
 - Cross-platform compatibility with Linux environments
