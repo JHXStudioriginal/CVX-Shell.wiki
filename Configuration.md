@@ -31,6 +31,21 @@ CVX Shell allows custom aliases and other prompt customizations.
 
   `[user@mycomputer] cvx> $`
 
+#### Using Escape Sequences:
+You can also include escape sequences for formatting, colors, or special effects:
+
+| Sequence | Description |
+|-----------|-------------|
+| `\n` | New line |
+| `\t` | Tab |
+| `\r` | Carriage return |
+| `\a` | Bell sound |
+| `\v` | Vertical tab |
+| `\\` | Backslash |
+| `\"` | Double quote |
+| `\$` | Literal dollar sign |
+| `\xHH` | Hex byte |
+
   #### NOTE:
   * CVX Shell automatically adds `$` to end of the prompt.
 
@@ -50,5 +65,5 @@ CVX Shell allows custom aliases and other prompt customizations.
 
   When CVX Shell starts, it will automatically change to this directory:
   `/usr`
-### NOTE
+#### NOTE
   * Make sure the specified directory exists, otherwise CVX Shell will default to the current user's home directory.
