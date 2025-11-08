@@ -12,6 +12,7 @@ CVX Shell allows custom aliases and other prompt customizations.
 
    #### NOTE:
    * You can have a maximum of 64 aliases.
+   * Each alias must be on a separate line.
 
 ### 2. Custom prompts:
    #### Default prompt:
