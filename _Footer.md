@@ -1,5 +1,2 @@
 
-***
-                                                                 © 2025 JHX Studio's.
-
-***
+© 2025 JHX Studio's.
