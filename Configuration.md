@@ -4,6 +4,7 @@ CVX Shell allows custom aliases and other prompt customizations.
 
 ### 1. Aliases:
    You can add your own aliases using this line:
+
    `ALIAS="name-command"`
 
    #### Example alias:
