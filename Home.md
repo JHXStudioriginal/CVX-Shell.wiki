@@ -7,7 +7,7 @@ CVX is a simple, lightweight shell written in C, perfect for tinkering, learning
 ## Key Features
 
 - Fast and lightweight command execution
-- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, and **history expansion (`!!`)**
+- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **history expansion (`!!`, `!N`, `!-N`)**, and escape sequences in `echo`
 - Modular design makes it easy to extend
 - Supports **aliases** and simple **scripting**
 - Works smoothly on most Linux environments
@@ -26,7 +26,7 @@ CVX comes with a handful of essential built-in commands:
 | `help` | Show all available built-in commands |
 | `history` | Show the list of executed commands |
 | `!!` | Repeat the last command from history |
-| `echo [args]` | Print arguments, supports environment variables like `$HOME` |
+| `echo [args]` | Print arguments, supports environment variables (`$HOME`) and escape sequences (`\n`, `\t`, `\xHH`, etc.) |
 | `export VAR=value` | Set environment variables |
 | `ls` | Lists files, automatically adds `--color=auto` |
 | `cvx --version` | Display CVX Shell version |
