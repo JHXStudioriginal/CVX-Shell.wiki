@@ -3,8 +3,15 @@ CVX Shell allows custom aliases and other prompt customizations.
 * Configuration file: /etc/cvx.conf
 
 ### 1. Aliases:
+   You can add your own aliases using this line:
+   `ALIAS="name-command"`
+
    #### Example alias:
    `ALIAS="ll-ls -l"`
+
+   #### NOTE:
+   * You can have a maximum of 64 aliases.
+
 ### 2. Custom prompts:
    #### Default prompt:
    `PROMPT=default`
@@ -22,7 +29,7 @@ CVX Shell allows custom aliases and other prompt customizations.
 
   `[user@mycomputer] cvx> $`
 
-  ### NOTE:
+  #### NOTE:
   * CVX Shell automatically adds `$` to end of the prompt.
 
 ### 3. History:
