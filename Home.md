@@ -43,6 +43,13 @@ CVX comes with a handful of essential built-in commands:
 
 ---
 
+### Technical Details
+- Written in **99% C, 1% Makefile**
+- Binary size: **~99 KB** (smaller than dash!)
+- No external dependencies – only links against `libc`
+
+---
+
 #### License
 
 ###### CVX Shell is free software, released under GNU GPL v3.0.  
