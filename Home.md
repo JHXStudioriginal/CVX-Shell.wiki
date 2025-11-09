@@ -50,6 +50,10 @@ CVX comes with a handful of essential built-in commands:
 
 ---
 
+### For configuration and advanced usage, see the [Configuration page](https://github.com/JHXStudioriginal/CVX-Shell/wiki/Configuration).
+
+---
+
 #### License
 
 ###### CVX Shell is free software, released under GNU GPL v3.0.  
