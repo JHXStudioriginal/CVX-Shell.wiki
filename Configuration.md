@@ -46,9 +46,6 @@ You can also include escape sequences for formatting, colors, or special effects
 | `\$` | Literal dollar sign |
 | `\xHH` | Hex byte |
 
-  #### NOTE:
-  * CVX Shell automatically adds `$` to end of the prompt.
-
 ### 3. History:
   CVX Shell allows you to enable or disable command history, so you can keep track of previously executed commands or turn it off for a cleaner session.
 
