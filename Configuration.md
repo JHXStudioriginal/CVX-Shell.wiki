@@ -67,3 +67,9 @@ You can also include escape sequences for formatting, colors, or special effects
   `/usr`
 #### NOTE
   * Make sure the specified directory exists, otherwise CVX Shell will default to the current user's home directory.
+
+---
+
+### For installation instructions see the [Installation page](https://github.com/JHXStudioriginal/CVX-Shell/wiki/Installation).
+
+---
