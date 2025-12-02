@@ -7,7 +7,7 @@ CVX is a simple, lightweight shell written in C, perfect for tinkering, learning
 ## Key Features
 
 - Fast and lightweight command execution
-- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **history expansion (`!!`, `!N`, `!-N`)**, and escape sequences in `echo`
+- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **history expansion (`!!`)**, and escape sequences in `echo`
 - Modular design makes it easy to extend
 - Supports **aliases** and simple **scripting**
 - Works smoothly on most Linux environments
@@ -44,8 +44,8 @@ CVX comes with a handful of essential built-in commands:
 ---
 
 ### Technical Details
-- Written in **99% C, 1% Makefile**
-- Binary size: **~99 KB** (smaller than dash!)
+- Written in **100% C**
+- Binary size: **~120 KB**
 - No external dependencies – only links against `libc`
 
 ---
@@ -56,5 +56,5 @@ CVX comes with a handful of essential built-in commands:
 
 #### License
 
-###### CVX Shell is free software, released under GNU GPL v3.0.  
+###### CVX Shell is free software, released under Elasna Open Source License v2.  
 ###### Includes [linenoise](https://github.com/antirez/linenoise) by antirez (BSD 2-Clause License).
