@@ -32,7 +32,7 @@ CVX Shell allows custom aliases and other prompt customizations.
   `[user@mycomputer] cvx> $`
 
 #### Using Escape Sequences:
-You can also include escape sequences for formatting, colors, or special effects:
+You can also include escape sequences for formatting or special effects:
 
 | Sequence | Description |
 |-----------|-------------|
@@ -45,6 +45,9 @@ You can also include escape sequences for formatting, colors, or special effects
 | `\"` | Double quote |
 | `\$` | Literal dollar sign |
 | `\xHH` | Hex byte |
+
+   #### NOTE:
+   * We do not recommend using the formatting options listed above for colors, as they may cause glitches. Anyone choosing to use them does so at their own risk.
 
 ### 3. History:
   CVX Shell allows you to enable or disable command history, so you can keep track of previously executed commands or turn it off for a cleaner session.
