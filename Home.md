@@ -7,7 +7,7 @@ CVX is a simple, lightweight shell written in C, perfect for tinkering, learning
 ## Key Features
 
 - Fast and lightweight command execution
-- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **`history`**, and escape sequences in `echo`
+- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **logical OR (`||`)**, **`history`**, and escape sequences in `echo`
 - Modular design makes it easy to extend
 - Supports **aliases** and simple **scripting**
 - Works smoothly on most Linux environments
@@ -37,7 +37,7 @@ CVX comes with a handful of essential built-in commands:
 ### Notes
 
 - Pipelines support up to 16 commands. Beyond that, CVX will refuse to run the pipeline.
-- `cvx -l` loads `/etc/profile` and `~/.profile`. Be careful not to overwrite important files.
+- `cvx -l` loads `/etc/profile` and `~/.profile`.
 - Fast, tiny C implementation with [linenoise](https://github.com/antirez/linenoise) for line editing.
 
 ---
