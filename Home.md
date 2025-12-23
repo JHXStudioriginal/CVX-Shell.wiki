@@ -1,13 +1,18 @@
 # CVX Shell
 
-CVX is a simple, lightweight shell written in C, perfect for tinkering, learning, or just messing around in your terminal.
+**CVX**, or rather **Compact Virtual eXecutor**, is a lightweight POSIX-style shell written in C, focused on fast and efficient command execution.
 
 ---
 
 ## Key Features
 
 - Fast and lightweight command execution
-- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, **logical AND (`&&`)**, **logical OR (`||`)**, **`history`**, and escape sequences in `echo`
+- Supports **pipes (`|`)**, **redirections (`<`, `>`, `>>`, `<<`)**, logical **AND (`&&`)**, logical **OR (`||`)**
+- Job control support:
+  - Background execution (`&`)
+  - Stopped jobs (`Ctrl+Z`)
+  - Foreground and background job control (`fg`, `bg`)
+- Command history and escape sequences in `echo`
 - Modular design makes it easy to extend
 - Supports **aliases** and simple **scripting**
 - Works smoothly on most Linux environments
@@ -17,7 +22,7 @@ CVX is a simple, lightweight shell written in C, perfect for tinkering, learning
 
 ## Built-in Commands
 
-CVX comes with a handful of essential built-in commands:
+CVX comes with a set of essential built-in commands:
 
 | Command | Description |
 |---------|-------------|
@@ -25,24 +30,47 @@ CVX comes with a handful of essential built-in commands:
 | `pwd` | Show the current working directory (`-L` logical, `-P` physical, `--help`) |
 | `help` | Show all available built-in commands |
 | `history` | Show the list of executed commands |
-| `echo [args]` | Print arguments, supports environment variables (`$HOME`) and escape sequences (`\n`, `\t`, `\xHH`, etc.) |
+| `echo [args]` | Print arguments, supports environment variables (`$HOME`) and escape sequences |
 | `export VAR=value` | Set environment variables |
 | `ls` | Lists files, automatically adds `--color=auto` |
+| `jobs` | List active background and stopped jobs |
+| `fg [job]` | Resume a job in the foreground |
+| `bg [job]` | Resume a stopped job in the background |
+| `exit` | Exit the CVX shell |
 | `cvx --version` | Display CVX Shell version |
 | `cvx -version` | Alternative version display |
 | `cvx -v` | Another alternative version display |
 
 ---
 
+## Job Control
+
+CVX includes a POSIX-style job control system similar to traditional Unix shells.
+
+- Run a command in the background:
+`sleep 10 &`
+- Suspend running jobs with `Ctrl+Z`
+- List jobs:
+`jobs`
+- Resume jobs:
+`fg %1`
+`bg %1`
+
+Job control works with simple commands and partially with pipelines and background pipelines.
+
+---
+
 ### Notes
 
-- Pipelines support up to 16 commands. Beyond that, CVX will refuse to run the pipeline.
+- Pipelines support up to **16 commands**. Beyond that, CVX will refuse to run the pipeline.
 - `cvx -l` loads `/etc/profile` and `~/.profile`.
+- Job control relies on proper process group and terminal handling.
 - Fast, tiny C implementation with [linenoise](https://github.com/antirez/linenoise) for line editing.
 
 ---
 
 ### Technical Details
+
 - Written in **100% C**
 - Binary size: **~120 KB**
 - No external dependencies – only links against `libc`
