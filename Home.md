@@ -83,5 +83,5 @@ Job control works with simple commands and partially with pipelines and backgrou
 
 #### License
 
-###### CVX Shell is free software, released under Elasna Open Source License v2.  
+###### CVX Shell is free software, released under Elasna Open Source License V3.  
 ###### Includes [linenoise](https://github.com/antirez/linenoise) by antirez (BSD 2-Clause License).
