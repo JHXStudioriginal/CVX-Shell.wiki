@@ -72,8 +72,8 @@ Job control works with simple commands and partially with pipelines and backgrou
 ### Technical Details
 
 - Written in **100% C**
-- Binary size: **~120 KB**
-- No external dependencies – only links against `libc`
+- Binary size: **~70 KB**
+- No external dependencies – only links against `libc` and `libm`
 
 ---
 
