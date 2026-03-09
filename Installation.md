@@ -4,6 +4,6 @@
 2. Navigate to the project directory:
    `cd CVX-Shell`
 3. Build:
-   `sudo make install`
+   `make`
 
 ###### command `sudo make install` install CVX Shell to /usr/local/bin/ and creates a configuration file `/etc/cvx.conf` with basic settings.
