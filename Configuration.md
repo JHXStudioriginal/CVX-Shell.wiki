@@ -1,6 +1,6 @@
 ## Configuration
 CVX Shell allows custom aliases and other prompt customizations.
-* Configuration file: /etc/cvx.conf
+* Configuration files: /etc/cvx.conf and ~/.cvx.conf
 
 ### 1. Aliases:
    You can add your own aliases using this line:
@@ -29,7 +29,7 @@ CVX Shell allows custom aliases and other prompt customizations.
 
   #### Example output:
 
-  `[user@mycomputer] cvx> $`
+  `[user@mycomputer] cvx> `
 
 #### Using Escape Sequences:
 You can also include escape sequences for formatting or special effects:
