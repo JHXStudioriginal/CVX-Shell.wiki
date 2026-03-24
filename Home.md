@@ -47,15 +47,6 @@ CVX comes with a set of essential built-in commands:
 
 ---
 
-## Installation
-
-Building from source is straightforward using `make`:
-
-    git clone https://github.com/JHXStudioriginal/CVX-Shell.git
-    cd CVX-Shell
-    make
-    ./cvx
-
 ### Startup Arguments:
 - `cvx --version` / `-v`: Display shell version.
 - `cvx -c "<command>"`: Run a command and exit.
