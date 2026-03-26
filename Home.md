@@ -9,12 +9,18 @@
 - **Fast and lightweight** command execution.
 - Supports **Pipes (`|`)**, **Redirections (`>`, `>>`, `<`, `<<` heredoc)**.
 - Logical operators: **AND (`&&`)** and **OR (`||`)**.
+- **Control Flow**:
+  - **Conditional statements** (`if`/`else`).
+  - **Loops**: `for`, `while`, and `until`.
+  - Loop control using `break` and `continue`.
+  - Block definition using the null command (`:`).
 - **Job Control** support:
   - Background execution (`&`).
   - Stopped jobs (`Ctrl+Z`).
   - Foreground and background job control (`fg`, `bg`).
 - **Advanced Features**:
   - **Functions**: Define and manage your own shell functions.
+  - **Execution**: Dynamic command execution via `exec`.
   - **Quoting**: Proper handling of arguments with spaces using quotes.
   - **Globbing**: File pattern matching (e.g., `*.c`, `?`).
 - Command history and escape sequences in `echo`.
@@ -36,13 +42,17 @@ CVX comes with a set of essential built-in commands:
 | `ls` | Lists files, automatically adds `--color=auto`. |
 | `echo` | Print arguments, supports environment variables and escape sequences. |
 | `export` | Set environment variables (`VAR=value`). |
-| `alias` | Create an alias (`alias name-command`). |
+| `alias` | Create an alias (`alias name=command`). |
 | `unalias` | Remove a specified alias. |
 | `functions` | List all defined shell functions. |
 | `delfunc` | Delete a specified function. |
 | `jobs` | List active background and stopped jobs. |
 | `fg [job]` | Resume a job in the foreground. |
 | `bg [job]` | Resume a stopped job in the background. |
+| `break [n]` | Exit from within a for, while, or until loop. |
+| `continue [n]` | Resume the next iteration of an enclosing loop. |
+| `:` | Null command (returns 0 exit status). |
+| `exec [cmd]` | Replace the shell with the specified command. |
 | `exit` | Exit the CVX shell. |
 
 ---
@@ -83,7 +93,7 @@ See the [Configuration page](https://github.com/JHXStudioriginal/CVX-Shell/wiki/
 ## Technical Details
 
 - **Language**: Written in 100% C.
-- **Binary Size**: ~70 KB.
+- **Binary Size**: ~80 KB.
 - **Dependencies**: Only links against `libc`.
 - **Line Editing**: Powered by [linenoise](https://github.com/antirez/linenoise).
 
