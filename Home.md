@@ -42,7 +42,7 @@ CVX comes with a set of essential built-in commands:
 | `ls` | Lists files, automatically adds `--color=auto`. |
 | `echo` | Print arguments, supports environment variables and escape sequences. |
 | `export` | Set environment variables (`VAR=value`). |
-| `alias` | Create an alias (`alias name=command`). |
+| `alias` | Create an alias (`alias name-command`). |
 | `unalias` | Remove a specified alias. |
 | `functions` | List all defined shell functions. |
 | `delfunc` | Delete a specified function. |
