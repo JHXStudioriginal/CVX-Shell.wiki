@@ -93,7 +93,7 @@ See the [Configuration page](https://github.com/JHXStudioriginal/CVX-Shell/wiki/
 ## Technical Details
 
 - **Language**: Written in 100% C.
-- **Binary Size**: ~80 KB.
+- **Binary Size**: ~90 KB.
 - **Dependencies**: Only links against `libc`.
 - **Line Editing**: Powered by [linenoise](https://github.com/antirez/linenoise).
 
